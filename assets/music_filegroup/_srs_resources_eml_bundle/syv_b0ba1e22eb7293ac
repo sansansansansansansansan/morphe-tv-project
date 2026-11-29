@@ -1,0 +1,2 @@
+
+syv|b0ba1e22eb7293acvar Mo=class extends K{static l(){return new Mo(C(8))}static parse(a){return new Mo(D(a,8))}create(a){return new Mo(a)}get key(){return G(this.h,1,"",9)}set key(a){F(this.h,1,a,9)}get title(){return G(this.h,4,"",9)}set title(a){Q(this.h,4);Q(this.h,5);F(this.h,4,a,9)}};(¬§ÊÛ®Ä‡İ°: $18ü ;3Kù2hŠÁ<J¿¾½ÔAMà(ş¾ïnö¨êì

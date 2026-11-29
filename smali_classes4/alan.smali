@@ -1,0 +1,274 @@
+.class Lalan;
+.super Lbjxg;
+.source "PG"
+
+
+# virtual methods
+.method protected final bridge synthetic a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    check-cast p1, Lcjzs;
+
+    .line 2
+    .line 3
+    sget-object p0, Lbxbu;->a:Lbxbu;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lbnil;->createBuilder()Lbnid;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    check-cast p0, Lbxbt;
+
+    .line 10
+    .line 11
+    iget v0, p1, Lcjzs;->b:I
+
+    .line 12
+    .line 13
+    and-int/lit8 v0, v0, 0x1
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    iget-wide v0, p1, Lcjzs;->c:J
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Lbnid;->copyOnWrite()V
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object v2, p0, Lbxbt;->instance:Lbnil;
+
+    .line 23
+    .line 24
+    check-cast v2, Lbxbu;
+
+    .line 25
+    .line 26
+    iget v3, v2, Lbxbu;->b:I
+
+    .line 27
+    .line 28
+    or-int/lit8 v3, v3, 0x1
+
+    .line 29
+    .line 30
+    iput v3, v2, Lbxbu;->b:I
+
+    .line 31
+    .line 32
+    iput-wide v0, v2, Lbxbu;->c:J
+
+    .line 33
+    .line 34
+    :cond_0
+    iget v0, p1, Lcjzs;->b:I
+
+    .line 35
+    .line 36
+    and-int/lit8 v0, v0, 0x2
+
+    .line 37
+    .line 38
+    if-eqz v0, :cond_1
+
+    .line 39
+    .line 40
+    iget v0, p1, Lcjzs;->d:I
+
+    .line 41
+    .line 42
+    invoke-virtual {p0}, Lbnid;->copyOnWrite()V
+
+    .line 43
+    .line 44
+    .line 45
+    iget-object v1, p0, Lbxbt;->instance:Lbnil;
+
+    .line 46
+    .line 47
+    check-cast v1, Lbxbu;
+
+    .line 48
+    .line 49
+    iget v2, v1, Lbxbu;->b:I
+
+    .line 50
+    .line 51
+    or-int/lit8 v2, v2, 0x2
+
+    .line 52
+    .line 53
+    iput v2, v1, Lbxbu;->b:I
+
+    .line 54
+    .line 55
+    iput v0, v1, Lbxbu;->d:I
+
+    .line 56
+    .line 57
+    :cond_1
+    iget v0, p1, Lcjzs;->b:I
+
+    .line 58
+    .line 59
+    and-int/lit8 v0, v0, 0x4
+
+    .line 60
+    .line 61
+    if-eqz v0, :cond_2
+
+    .line 62
+    .line 63
+    iget v0, p1, Lcjzs;->e:I
+
+    .line 64
+    .line 65
+    invoke-virtual {p0}, Lbnid;->copyOnWrite()V
+
+    .line 66
+    .line 67
+    .line 68
+    iget-object v1, p0, Lbxbt;->instance:Lbnil;
+
+    .line 69
+    .line 70
+    check-cast v1, Lbxbu;
+
+    .line 71
+    .line 72
+    iget v2, v1, Lbxbu;->b:I
+
+    .line 73
+    .line 74
+    or-int/lit8 v2, v2, 0x4
+
+    .line 75
+    .line 76
+    iput v2, v1, Lbxbu;->b:I
+
+    .line 77
+    .line 78
+    iput v0, v1, Lbxbu;->e:I
+
+    .line 79
+    .line 80
+    :cond_2
+    iget v0, p1, Lcjzs;->b:I
+
+    .line 81
+    .line 82
+    and-int/lit8 v0, v0, 0x8
+
+    .line 83
+    .line 84
+    if-eqz v0, :cond_3
+
+    .line 85
+    .line 86
+    iget-boolean v0, p1, Lcjzs;->f:Z
+
+    .line 87
+    .line 88
+    invoke-virtual {p0}, Lbnid;->copyOnWrite()V
+
+    .line 89
+    .line 90
+    .line 91
+    iget-object v1, p0, Lbxbt;->instance:Lbnil;
+
+    .line 92
+    .line 93
+    check-cast v1, Lbxbu;
+
+    .line 94
+    .line 95
+    iget v2, v1, Lbxbu;->b:I
+
+    .line 96
+    .line 97
+    or-int/lit8 v2, v2, 0x8
+
+    .line 98
+    .line 99
+    iput v2, v1, Lbxbu;->b:I
+
+    .line 100
+    .line 101
+    iput-boolean v0, v1, Lbxbu;->f:Z
+
+    .line 102
+    .line 103
+    :cond_3
+    iget v0, p1, Lcjzs;->b:I
+
+    .line 104
+    .line 105
+    and-int/lit8 v0, v0, 0x10
+
+    .line 106
+    .line 107
+    if-eqz v0, :cond_4
+
+    .line 108
+    .line 109
+    iget-wide v0, p1, Lcjzs;->g:J
+
+    .line 110
+    .line 111
+    invoke-virtual {p0}, Lbnid;->copyOnWrite()V
+
+    .line 112
+    .line 113
+    .line 114
+    iget-object p1, p0, Lbxbt;->instance:Lbnil;
+
+    .line 115
+    .line 116
+    check-cast p1, Lbxbu;
+
+    .line 117
+    .line 118
+    iget v2, p1, Lbxbu;->b:I
+
+    .line 119
+    .line 120
+    or-int/lit8 v2, v2, 0x10
+
+    .line 121
+    .line 122
+    iput v2, p1, Lbxbu;->b:I
+
+    .line 123
+    .line 124
+    iput-wide v0, p1, Lbxbu;->g:J
+
+    .line 125
+    .line 126
+    :cond_4
+    invoke-virtual {p0}, Lbnid;->build()Lbnil;
+
+    .line 127
+    .line 128
+    .line 129
+    move-result-object p0
+
+    .line 130
+    check-cast p0, Lbxbu;
+
+    .line 131
+    .line 132
+    return-object p0
+.end method

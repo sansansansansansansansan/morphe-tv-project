@@ -1,0 +1,29 @@
+.class final Lciav;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# static fields
+.field public static final a:Lciaw;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lciaw;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lciay;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lciav;->a:Lciaw;
+
+    .line 7
+    .line 8
+    return-void
+.end method

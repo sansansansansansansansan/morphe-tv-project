@@ -1,0 +1,8 @@
+.class public interface abstract Lclk;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# virtual methods
+.method public abstract a(JLciy;)V
+.end method

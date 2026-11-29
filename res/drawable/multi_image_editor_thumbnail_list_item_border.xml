@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/green_screen_media_item_corner_radius" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1.0dp" android:color="?ytTextPrimary" />
+        </shape>
+    </item>
+    <item android:left="1.0dp" android:top="1.0dp" android:right="1.0dp" android:bottom="1.0dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/green_screen_media_item_corner_radius" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1.0dp" android:color="?ytOverlayBackgroundSolid" />
+        </shape>
+    </item>
+</layer-list>

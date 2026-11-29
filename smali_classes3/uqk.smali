@@ -1,0 +1,332 @@
+.class final Luqk;
+.super Landroid/content/BroadcastReceiver;
+.source "PG"
+
+
+# instance fields
+.field public final a:Luyt;
+
+.field public b:Z
+
+.field public c:Z
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public constructor <init>(Luyt;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Luqk;->a:Luyt;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Landroid/content/Context;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Luqk;->a:Luyt;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Luyt;->b()Landroid/content/Context;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final b()Luqd;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Luqk;->a:Luyt;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Luyt;->aL()Luqd;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public final c()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Luqk;->a:Luyt;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Luyt;->C()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Luyt;->A()V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Luyt;->A()V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-boolean v0, p0, Luqk;->b:Z
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_0
+    invoke-virtual {p0}, Luqk;->b()Luqd;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    iget-object v0, v0, Luqd;->k:Luqb;
+
+    .line 22
+    .line 23
+    const-string v1, "Unregistering connectivity change receiver"
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Luqb;->a(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    const/4 v0, 0x0
+
+    .line 29
+    iput-boolean v0, p0, Luqk;->b:Z
+
+    .line 30
+    .line 31
+    iput-boolean v0, p0, Luqk;->c:Z
+
+    .line 32
+    .line 33
+    invoke-virtual {p0}, Luqk;->a()Landroid/content/Context;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    :try_start_0
+    invoke-virtual {v0, p0}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :catch_0
+    move-exception v0
+
+    .line 42
+    invoke-virtual {p0}, Luqk;->b()Luqd;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p0
+
+    .line 46
+    iget-object p0, p0, Luqd;->c:Luqb;
+
+    .line 47
+    .line 48
+    const-string v1, "Failed to unregister the network broadcast receiver"
+
+    .line 49
+    .line 50
+    invoke-virtual {p0, v1, v0}, Luqb;->b(Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+.end method
+
+.method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+    .locals 2
+
+    .line 1
+    iget-object p1, p0, Luqk;->a:Luyt;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Luyt;->C()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p2
+
+    .line 10
+    invoke-virtual {p0}, Luqk;->b()Luqd;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    iget-object v0, v0, Luqd;->k:Luqb;
+
+    .line 15
+    .line 16
+    const-string v1, "NetworkBroadcastReceiver received action"
+
+    .line 17
+    .line 18
+    invoke-virtual {v0, v1, p2}, Luqb;->b(Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v0, "android.net.conn.CONNECTIVITY_CHANGE"
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-eqz v0, :cond_1
+
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Luyt;->p()Luqi;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p2
+
+    .line 33
+    invoke-virtual {p2}, Luqi;->d()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p2
+
+    .line 37
+    iget-boolean v0, p0, Luqk;->c:Z
+
+    .line 38
+    .line 39
+    if-eq v0, p2, :cond_0
+
+    .line 40
+    .line 41
+    iput-boolean p2, p0, Luqk;->c:Z
+
+    .line 42
+    .line 43
+    invoke-virtual {p1}, Luyt;->aM()Lurj;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object p1
+
+    .line 47
+    new-instance p2, Luqj;
+
+    .line 48
+    .line 49
+    invoke-direct {p2, p0}, Luqj;-><init>(Luqk;)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p1, p2}, Lurj;->g(Ljava/lang/Runnable;)V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_0
+    return-void
+
+    .line 56
+    :cond_1
+    invoke-virtual {p0}, Luqk;->b()Luqd;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p0
+
+    .line 60
+    iget-object p0, p0, Luqd;->f:Luqb;
+
+    .line 61
+    .line 62
+    const-string p1, "NetworkBroadcastReceiver received unknown action"
+
+    .line 63
+    .line 64
+    invoke-virtual {p0, p1, p2}, Luqb;->b(Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 65
+    .line 66
+    .line 67
+    return-void
+.end method

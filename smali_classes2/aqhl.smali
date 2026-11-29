@@ -1,0 +1,35 @@
+.class public final synthetic Laqhl;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lbjxt;
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Laqhr;->d(Ljava/lang/Throwable;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p0, 0x0
+
+    .line 7
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method

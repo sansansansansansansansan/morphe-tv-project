@@ -1,0 +1,416 @@
+.class public abstract Lcom/google/protobuf/AbstractMessageLite;
+.super Ljava/lang/Object;
+.source "AbstractMessageLite.java"
+
+# interfaces
+.implements Lcom/google/protobuf/MessageLite;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/protobuf/AbstractMessageLite$Builder;,
+        Lcom/google/protobuf/AbstractMessageLite$InternalOneOfEnum;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<MessageType:",
+        "Lcom/google/protobuf/AbstractMessageLite<",
+        "TMessageType;TBuilderType;>;BuilderType:",
+        "Lcom/google/protobuf/AbstractMessageLite$Builder<",
+        "TMessageType;TBuilderType;>;>",
+        "Ljava/lang/Object;",
+        "Lcom/google/protobuf/MessageLite;"
+    }
+.end annotation
+
+
+# instance fields
+.field protected memoizedHashCode:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 34
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    .line 38
+    iput v0, p0, Lcom/google/protobuf/AbstractMessageLite;->memoizedHashCode:I
+
+    return-void
+.end method
+
+.method public static addAll(Ljava/lang/Iterable;Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x10,
+            0x10
+        }
+        names = {
+            "values",
+            "list"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/Iterable<",
+            "TT;>;",
+            "Ljava/util/List<",
+            "-TT;>;)V"
+        }
+    .end annotation
+
+    .line 127
+    invoke-static {p0, p1}, Lcom/google/protobuf/AbstractMessageLite$Builder;->addAll(Ljava/lang/Iterable;Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public static checkByteStringIsUtf8(Lcom/google/protobuf/ByteString;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "byteString"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/IllegalArgumentException;
+        }
+    .end annotation
+
+    .line 121
+    invoke-virtual {p0}, Lcom/google/protobuf/ByteString;->isValidUtf8()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    return-void
+
+    .line 122
+    :cond_0
+    const-string p0, "Byte string is not UTF-8."
+
+    invoke-static {p0}, Lcom/google/common/base/Utf8$$ExternalSyntheticBUOutline0;->m(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private getSerializingExceptionMessage(Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "target"
+        }
+    .end annotation
+
+    .line 112
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Serializing "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 113
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " to a "
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " threw an IOException (should never happen)."
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public getMemoizedSerializedSize()I
+    .locals 0
+
+    .line 88
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p0
+.end method
+
+.method public getSerializedSize(Lcom/google/protobuf/Schema;)I
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "schema"
+        }
+    .end annotation
+
+    .line 98
+    invoke-virtual {p0}, Lcom/google/protobuf/AbstractMessageLite;->getMemoizedSerializedSize()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_0
+
+    .line 100
+    invoke-interface {p1, p0}, Lcom/google/protobuf/Schema;->getSerializedSize(Ljava/lang/Object;)I
+
+    move-result p1
+
+    .line 101
+    invoke-virtual {p0, p1}, Lcom/google/protobuf/AbstractMessageLite;->setMemoizedSerializedSize(I)V
+
+    return p1
+
+    :cond_0
+    return v0
+.end method
+
+.method public newUninitializedMessageException()Lcom/google/protobuf/UninitializedMessageException;
+    .locals 1
+
+    .line 108
+    new-instance v0, Lcom/google/protobuf/UninitializedMessageException;
+
+    invoke-direct {v0, p0}, Lcom/google/protobuf/UninitializedMessageException;-><init>(Lcom/google/protobuf/MessageLite;)V
+
+    return-object v0
+.end method
+
+.method public setMemoizedSerializedSize(I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "size"
+        }
+    .end annotation
+
+    .line 92
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    throw p0
+.end method
+
+.method public toByteArray()[B
+    .locals 2
+
+    .line 55
+    :try_start_0
+    invoke-interface {p0}, Lcom/google/protobuf/MessageLite;->getSerializedSize()I
+
+    move-result v0
+
+    new-array v0, v0, [B
+
+    .line 56
+    invoke-static {v0}, Lcom/google/protobuf/CodedOutputStream;->newInstance([B)Lcom/google/protobuf/CodedOutputStream;
+
+    move-result-object v1
+
+    .line 57
+    invoke-interface {p0, v1}, Lcom/google/protobuf/MessageLite;->writeTo(Lcom/google/protobuf/CodedOutputStream;)V
+
+    .line 58
+    invoke-virtual {v1}, Lcom/google/protobuf/CodedOutputStream;->checkNoSpaceLeft()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
+    move-exception v0
+
+    .line 61
+    const-string v1, "byte array"
+
+    invoke-direct {p0, v1}, Lcom/google/protobuf/AbstractMessageLite;->getSerializingExceptionMessage(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0, v0}, Lcom/google/common/hash/Striped64$$ExternalSyntheticBUOutline0;->m(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public toByteString()Lcom/google/protobuf/ByteString;
+    .locals 2
+
+    .line 44
+    :try_start_0
+    invoke-interface {p0}, Lcom/google/protobuf/MessageLite;->getSerializedSize()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/google/protobuf/ByteString;->newCodedBuilder(I)Lcom/google/protobuf/ByteString$CodedBuilder;
+
+    move-result-object v0
+
+    .line 45
+    invoke-virtual {v0}, Lcom/google/protobuf/ByteString$CodedBuilder;->getCodedOutput()Lcom/google/protobuf/CodedOutputStream;
+
+    move-result-object v1
+
+    invoke-interface {p0, v1}, Lcom/google/protobuf/MessageLite;->writeTo(Lcom/google/protobuf/CodedOutputStream;)V
+
+    .line 46
+    invoke-virtual {v0}, Lcom/google/protobuf/ByteString$CodedBuilder;->build()Lcom/google/protobuf/ByteString;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    move-exception v0
+
+    .line 48
+    const-string v1, "ByteString"
+
+    invoke-direct {p0, v1}, Lcom/google/protobuf/AbstractMessageLite;->getSerializingExceptionMessage(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0, v0}, Lcom/google/common/hash/Striped64$$ExternalSyntheticBUOutline0;->m(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public writeDelimitedTo(Ljava/io/OutputStream;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x10
+        }
+        names = {
+            "output"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 75
+    invoke-interface {p0}, Lcom/google/protobuf/MessageLite;->getSerializedSize()I
+
+    move-result v0
+
+    .line 78
+    invoke-static {v0}, Lcom/google/protobuf/CodedOutputStream;->computeUInt32SizeNoTag(I)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    .line 77
+    invoke-static {v1}, Lcom/google/protobuf/CodedOutputStream;->computePreferredBufferSize(I)I
+
+    move-result v1
+
+    .line 79
+    invoke-static {p1, v1}, Lcom/google/protobuf/CodedOutputStream;->newInstance(Ljava/io/OutputStream;I)Lcom/google/protobuf/CodedOutputStream;
+
+    move-result-object p1
+
+    .line 80
+    invoke-virtual {p1, v0}, Lcom/google/protobuf/CodedOutputStream;->writeUInt32NoTag(I)V
+
+    .line 81
+    invoke-interface {p0, p1}, Lcom/google/protobuf/MessageLite;->writeTo(Lcom/google/protobuf/CodedOutputStream;)V
+
+    .line 82
+    invoke-virtual {p1}, Lcom/google/protobuf/CodedOutputStream;->flush()V
+
+    return-void
+.end method
+
+.method public writeTo(Ljava/io/OutputStream;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x10
+        }
+        names = {
+            "output"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 67
+    invoke-interface {p0}, Lcom/google/protobuf/MessageLite;->getSerializedSize()I
+
+    move-result v0
+
+    invoke-static {v0}, Lcom/google/protobuf/CodedOutputStream;->computePreferredBufferSize(I)I
+
+    move-result v0
+
+    .line 68
+    invoke-static {p1, v0}, Lcom/google/protobuf/CodedOutputStream;->newInstance(Ljava/io/OutputStream;I)Lcom/google/protobuf/CodedOutputStream;
+
+    move-result-object p1
+
+    .line 69
+    invoke-interface {p0, p1}, Lcom/google/protobuf/MessageLite;->writeTo(Lcom/google/protobuf/CodedOutputStream;)V
+
+    .line 70
+    invoke-virtual {p1}, Lcom/google/protobuf/CodedOutputStream;->flush()V
+
+    return-void
+.end method

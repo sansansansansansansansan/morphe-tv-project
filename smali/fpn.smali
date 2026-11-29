@@ -1,0 +1,190 @@
+.class final Lfpn;
+.super Lcnmg;
+.source "PG"
+
+# interfaces
+.implements Lcnnn;
+
+
+# instance fields
+.field a:I
+
+.field synthetic b:Ljava/lang/Object;
+
+.field synthetic c:J
+
+
+# direct methods
+.method public constructor <init>(Lcnle;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x4
+
+    .line 2
+    invoke-direct {p0, v0, p1}, Lcnmg;-><init>(ILcnle;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p3, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p3}, Ljava/lang/Number;->longValue()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p0
+
+    .line 7
+    new-instance p3, Lfpn;
+
+    .line 8
+    .line 9
+    invoke-direct {p3, p4}, Lfpn;-><init>(Lcnle;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object p2, p3, Lfpn;->b:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    iput-wide p0, p3, Lfpn;->c:J
+
+    .line 15
+    .line 16
+    sget-object p0, Lcnid;->a:Lcnid;
+
+    .line 17
+    .line 18
+    invoke-virtual {p3, p0}, Lfpn;->d(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    return-object p0
+.end method
+
+.method public final d(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    sget-object v0, Lcnlq;->a:Lcnlq;
+
+    .line 2
+    .line 3
+    iget v1, p0, Lfpn;->a:I
+
+    .line 4
+    .line 5
+    const/4 v2, 0x1
+
+    .line 6
+    invoke-static {p1}, Lcnhu;->b(Ljava/lang/Object;)V
+
+    .line 7
+    .line 8
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    iget-object p1, p0, Lfpn;->b:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    iget-wide v3, p0, Lfpn;->c:J
+
+    .line 15
+    .line 16
+    invoke-static {}, Lfna;->b()V
+
+    .line 17
+    .line 18
+    .line 19
+    sget-object v1, Lfpp;->a:Ljava/lang/String;
+
+    .line 20
+    .line 21
+    const-string v5, "Cannot check for unfinished work"
+
+    .line 22
+    .line 23
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 24
+    .line 25
+    invoke-static {v1, v5, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 26
+    .line 27
+    .line 28
+    const-wide/16 v5, 0x7530
+
+    .line 29
+    .line 30
+    mul-long/2addr v3, v5
+
+    .line 31
+    sget-wide v5, Lfpp;->b:J
+
+    .line 32
+    .line 33
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->min(JJ)J
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide v3
+
+    .line 37
+    iput v2, p0, Lfpn;->a:I
+
+    .line 38
+    .line 39
+    invoke-static {v3, v4, p0}, Lcnui;->b(JLcnle;)Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p0
+
+    .line 43
+    if-ne p0, v0, :cond_1
+
+    .line 44
+    .line 45
+    return-object v0
+
+    .line 46
+    :cond_1
+    :goto_0
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object p0
+
+    .line 50
+    return-object p0
+.end method

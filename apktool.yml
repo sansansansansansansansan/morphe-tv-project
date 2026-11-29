@@ -1,469 +1,39 @@
-version: 2.10.0
-apkFileName: morphe-tv-installed.apk
-isFrameworkApk: false
+version: 3.0.3-dirty
+apkFileName: morphe-tv-focus-v2-before-install-backup.apk
 usesFramework:
   ids:
-  tag: null
+  - 1
 sdkInfo:
-packageInfo:
-  forcedPackageId: null
-  renameManifestPackage: null
+  minSdkVersion: 26
+  targetSdkVersion: 36
 versionInfo:
   versionCode: 93053230
   versionName: 9.30.53
-resourcesAreCompressed: false
-sharedLibrary: false
-sparseResources: false
-unknownFiles:
-  car-app-api.level: 0
-  LICENSE_OFL: 0
-  LICENSE_UNICODE: 0
-  MORPHE_BRANDING.TXT: 8
-  MORPHE_LICENSE.TXT: 8
-  MORPHE_LICENSE_NOTICE.TXT: 8
-  org/joda/time/format/messages.properties: 0
-  org/joda/time/format/messages_bg.properties: 0
-  org/joda/time/format/messages_ca.properties: 0
-  org/joda/time/format/messages_cs.properties: 0
-  org/joda/time/format/messages_da.properties: 0
-  org/joda/time/format/messages_de.properties: 0
-  org/joda/time/format/messages_el.properties: 0
-  org/joda/time/format/messages_en.properties: 0
-  org/joda/time/format/messages_es.properties: 0
-  org/joda/time/format/messages_eu.properties: 0
-  org/joda/time/format/messages_fi.properties: 0
-  org/joda/time/format/messages_fr.properties: 0
-  org/joda/time/format/messages_ga.properties: 0
-  org/joda/time/format/messages_hi.properties: 0
-  org/joda/time/format/messages_hu.properties: 0
-  org/joda/time/format/messages_in.properties: 0
-  org/joda/time/format/messages_it.properties: 0
-  org/joda/time/format/messages_iw.properties: 0
-  org/joda/time/format/messages_ja.properties: 0
-  org/joda/time/format/messages_kk.properties: 0
-  org/joda/time/format/messages_ms.properties: 0
-  org/joda/time/format/messages_nl.properties: 0
-  org/joda/time/format/messages_nn.properties: 0
-  org/joda/time/format/messages_no.properties: 0
-  org/joda/time/format/messages_pl.properties: 0
-  org/joda/time/format/messages_pt.properties: 0
-  org/joda/time/format/messages_ro.properties: 0
-  org/joda/time/format/messages_ru.properties: 0
-  org/joda/time/format/messages_sk.properties: 0
-  org/joda/time/format/messages_sq.properties: 0
-  org/joda/time/format/messages_sv.properties: 0
-  org/joda/time/format/messages_tr.properties: 0
-  org/joda/time/format/messages_uk.properties: 0
-  org/joda/time/format/messages_zh.properties: 0
-  org/joda/time/tz/data/CET: 0
-  org/joda/time/tz/data/EET: 0
-  org/joda/time/tz/data/WET: 0
-  org/joda/time/tz/data/ZoneInfoMap: 0
-  org/joda/time/tz/data/Africa/Abidjan: 0
-  org/joda/time/tz/data/Africa/Algiers: 0
-  org/joda/time/tz/data/Africa/Bissau: 0
-  org/joda/time/tz/data/Africa/Cairo: 0
-  org/joda/time/tz/data/Africa/Casablanca: 0
-  org/joda/time/tz/data/Africa/Ceuta: 0
-  org/joda/time/tz/data/Africa/El_Aaiun: 0
-  org/joda/time/tz/data/Africa/Johannesburg: 0
-  org/joda/time/tz/data/Africa/Juba: 0
-  org/joda/time/tz/data/Africa/Khartoum: 0
-  org/joda/time/tz/data/Africa/Lagos: 0
-  org/joda/time/tz/data/Africa/Maputo: 0
-  org/joda/time/tz/data/Africa/Monrovia: 0
-  org/joda/time/tz/data/Africa/Nairobi: 0
-  org/joda/time/tz/data/Africa/Ndjamena: 0
-  org/joda/time/tz/data/Africa/Sao_Tome: 0
-  org/joda/time/tz/data/Africa/Tripoli: 0
-  org/joda/time/tz/data/Africa/Tunis: 0
-  org/joda/time/tz/data/Africa/Windhoek: 0
-  org/joda/time/tz/data/America/Adak: 0
-  org/joda/time/tz/data/America/Anchorage: 0
-  org/joda/time/tz/data/America/Araguaina: 0
-  org/joda/time/tz/data/America/Asuncion: 0
-  org/joda/time/tz/data/America/Bahia: 0
-  org/joda/time/tz/data/America/Bahia_Banderas: 0
-  org/joda/time/tz/data/America/Barbados: 0
-  org/joda/time/tz/data/America/Belem: 0
-  org/joda/time/tz/data/America/Belize: 0
-  org/joda/time/tz/data/America/Boa_Vista: 0
-  org/joda/time/tz/data/America/Bogota: 0
-  org/joda/time/tz/data/America/Boise: 0
-  org/joda/time/tz/data/America/Cambridge_Bay: 0
-  org/joda/time/tz/data/America/Campo_Grande: 0
-  org/joda/time/tz/data/America/Cancun: 0
-  org/joda/time/tz/data/America/Caracas: 0
-  org/joda/time/tz/data/America/Cayenne: 0
-  org/joda/time/tz/data/America/Chicago: 0
-  org/joda/time/tz/data/America/Chihuahua: 0
-  org/joda/time/tz/data/America/Ciudad_Juarez: 0
-  org/joda/time/tz/data/America/Costa_Rica: 0
-  org/joda/time/tz/data/America/Coyhaique: 0
-  org/joda/time/tz/data/America/Cuiaba: 0
-  org/joda/time/tz/data/America/Danmarkshavn: 0
-  org/joda/time/tz/data/America/Dawson: 0
-  org/joda/time/tz/data/America/Dawson_Creek: 0
-  org/joda/time/tz/data/America/Denver: 0
-  org/joda/time/tz/data/America/Detroit: 0
-  org/joda/time/tz/data/America/Edmonton: 0
-  org/joda/time/tz/data/America/Eirunepe: 0
-  org/joda/time/tz/data/America/El_Salvador: 0
-  org/joda/time/tz/data/America/Fort_Nelson: 0
-  org/joda/time/tz/data/America/Fortaleza: 0
-  org/joda/time/tz/data/America/Glace_Bay: 0
-  org/joda/time/tz/data/America/Goose_Bay: 0
-  org/joda/time/tz/data/America/Grand_Turk: 0
-  org/joda/time/tz/data/America/Guatemala: 0
-  org/joda/time/tz/data/America/Guayaquil: 0
-  org/joda/time/tz/data/America/Guyana: 0
-  org/joda/time/tz/data/America/Halifax: 0
-  org/joda/time/tz/data/America/Havana: 0
-  org/joda/time/tz/data/America/Hermosillo: 0
-  org/joda/time/tz/data/America/Inuvik: 0
-  org/joda/time/tz/data/America/Iqaluit: 0
-  org/joda/time/tz/data/America/Jamaica: 0
-  org/joda/time/tz/data/America/Juneau: 0
-  org/joda/time/tz/data/America/La_Paz: 0
-  org/joda/time/tz/data/America/Lima: 0
-  org/joda/time/tz/data/America/Los_Angeles: 0
-  org/joda/time/tz/data/America/Maceio: 0
-  org/joda/time/tz/data/America/Managua: 0
-  org/joda/time/tz/data/America/Manaus: 0
-  org/joda/time/tz/data/America/Martinique: 0
-  org/joda/time/tz/data/America/Matamoros: 0
-  org/joda/time/tz/data/America/Mazatlan: 0
-  org/joda/time/tz/data/America/Menominee: 0
-  org/joda/time/tz/data/America/Merida: 0
-  org/joda/time/tz/data/America/Metlakatla: 0
-  org/joda/time/tz/data/America/Mexico_City: 0
-  org/joda/time/tz/data/America/Miquelon: 0
-  org/joda/time/tz/data/America/Moncton: 0
-  org/joda/time/tz/data/America/Monterrey: 0
-  org/joda/time/tz/data/America/Montevideo: 0
-  org/joda/time/tz/data/America/New_York: 0
-  org/joda/time/tz/data/America/Nome: 0
-  org/joda/time/tz/data/America/Noronha: 0
-  org/joda/time/tz/data/America/Nuuk: 0
-  org/joda/time/tz/data/America/Ojinaga: 0
-  org/joda/time/tz/data/America/Panama: 0
-  org/joda/time/tz/data/America/Paramaribo: 0
-  org/joda/time/tz/data/America/Phoenix: 0
-  org/joda/time/tz/data/America/Port-au-Prince: 0
-  org/joda/time/tz/data/America/Porto_Velho: 0
-  org/joda/time/tz/data/America/Puerto_Rico: 0
-  org/joda/time/tz/data/America/Punta_Arenas: 0
-  org/joda/time/tz/data/America/Rankin_Inlet: 0
-  org/joda/time/tz/data/America/Recife: 0
-  org/joda/time/tz/data/America/Regina: 0
-  org/joda/time/tz/data/America/Resolute: 0
-  org/joda/time/tz/data/America/Rio_Branco: 0
-  org/joda/time/tz/data/America/Santarem: 0
-  org/joda/time/tz/data/America/Santiago: 0
-  org/joda/time/tz/data/America/Santo_Domingo: 0
-  org/joda/time/tz/data/America/Sao_Paulo: 0
-  org/joda/time/tz/data/America/Scoresbysund: 0
-  org/joda/time/tz/data/America/Sitka: 0
-  org/joda/time/tz/data/America/St_Johns: 0
-  org/joda/time/tz/data/America/Swift_Current: 0
-  org/joda/time/tz/data/America/Tegucigalpa: 0
-  org/joda/time/tz/data/America/Thule: 0
-  org/joda/time/tz/data/America/Tijuana: 0
-  org/joda/time/tz/data/America/Toronto: 0
-  org/joda/time/tz/data/America/Vancouver: 0
-  org/joda/time/tz/data/America/Whitehorse: 0
-  org/joda/time/tz/data/America/Winnipeg: 0
-  org/joda/time/tz/data/America/Yakutat: 0
-  org/joda/time/tz/data/America/Argentina/Buenos_Aires: 0
-  org/joda/time/tz/data/America/Argentina/Catamarca: 0
-  org/joda/time/tz/data/America/Argentina/Cordoba: 0
-  org/joda/time/tz/data/America/Argentina/Jujuy: 0
-  org/joda/time/tz/data/America/Argentina/La_Rioja: 0
-  org/joda/time/tz/data/America/Argentina/Mendoza: 0
-  org/joda/time/tz/data/America/Argentina/Rio_Gallegos: 0
-  org/joda/time/tz/data/America/Argentina/Salta: 0
-  org/joda/time/tz/data/America/Argentina/San_Juan: 0
-  org/joda/time/tz/data/America/Argentina/San_Luis: 0
-  org/joda/time/tz/data/America/Argentina/Tucuman: 0
-  org/joda/time/tz/data/America/Argentina/Ushuaia: 0
-  org/joda/time/tz/data/America/Indiana/Indianapolis: 0
-  org/joda/time/tz/data/America/Indiana/Knox: 0
-  org/joda/time/tz/data/America/Indiana/Marengo: 0
-  org/joda/time/tz/data/America/Indiana/Petersburg: 0
-  org/joda/time/tz/data/America/Indiana/Tell_City: 0
-  org/joda/time/tz/data/America/Indiana/Vevay: 0
-  org/joda/time/tz/data/America/Indiana/Vincennes: 0
-  org/joda/time/tz/data/America/Indiana/Winamac: 0
-  org/joda/time/tz/data/America/Kentucky/Louisville: 0
-  org/joda/time/tz/data/America/Kentucky/Monticello: 0
-  org/joda/time/tz/data/America/North_Dakota/Beulah: 0
-  org/joda/time/tz/data/America/North_Dakota/Center: 0
-  org/joda/time/tz/data/America/North_Dakota/New_Salem: 0
-  org/joda/time/tz/data/Antarctica/Casey: 0
-  org/joda/time/tz/data/Antarctica/Davis: 0
-  org/joda/time/tz/data/Antarctica/Macquarie: 0
-  org/joda/time/tz/data/Antarctica/Mawson: 0
-  org/joda/time/tz/data/Antarctica/Palmer: 0
-  org/joda/time/tz/data/Antarctica/Rothera: 0
-  org/joda/time/tz/data/Antarctica/Troll: 0
-  org/joda/time/tz/data/Antarctica/Vostok: 0
-  org/joda/time/tz/data/Asia/Almaty: 0
-  org/joda/time/tz/data/Asia/Amman: 0
-  org/joda/time/tz/data/Asia/Anadyr: 0
-  org/joda/time/tz/data/Asia/Aqtau: 0
-  org/joda/time/tz/data/Asia/Aqtobe: 0
-  org/joda/time/tz/data/Asia/Ashgabat: 0
-  org/joda/time/tz/data/Asia/Atyrau: 0
-  org/joda/time/tz/data/Asia/Baghdad: 0
-  org/joda/time/tz/data/Asia/Baku: 0
-  org/joda/time/tz/data/Asia/Bangkok: 0
-  org/joda/time/tz/data/Asia/Barnaul: 0
-  org/joda/time/tz/data/Asia/Beirut: 0
-  org/joda/time/tz/data/Asia/Bishkek: 0
-  org/joda/time/tz/data/Asia/Chita: 0
-  org/joda/time/tz/data/Asia/Colombo: 0
-  org/joda/time/tz/data/Asia/Damascus: 0
-  org/joda/time/tz/data/Asia/Dhaka: 0
-  org/joda/time/tz/data/Asia/Dili: 0
-  org/joda/time/tz/data/Asia/Dubai: 0
-  org/joda/time/tz/data/Asia/Dushanbe: 0
-  org/joda/time/tz/data/Asia/Famagusta: 0
-  org/joda/time/tz/data/Asia/Gaza: 0
-  org/joda/time/tz/data/Asia/Hebron: 0
-  org/joda/time/tz/data/Asia/Ho_Chi_Minh: 0
-  org/joda/time/tz/data/Asia/Hong_Kong: 0
-  org/joda/time/tz/data/Asia/Hovd: 0
-  org/joda/time/tz/data/Asia/Irkutsk: 0
-  org/joda/time/tz/data/Asia/Jakarta: 0
-  org/joda/time/tz/data/Asia/Jayapura: 0
-  org/joda/time/tz/data/Asia/Jerusalem: 0
-  org/joda/time/tz/data/Asia/Kabul: 0
-  org/joda/time/tz/data/Asia/Kamchatka: 0
-  org/joda/time/tz/data/Asia/Karachi: 0
-  org/joda/time/tz/data/Asia/Kathmandu: 0
-  org/joda/time/tz/data/Asia/Khandyga: 0
-  org/joda/time/tz/data/Asia/Kolkata: 0
-  org/joda/time/tz/data/Asia/Krasnoyarsk: 0
-  org/joda/time/tz/data/Asia/Kuching: 0
-  org/joda/time/tz/data/Asia/Macau: 0
-  org/joda/time/tz/data/Asia/Magadan: 0
-  org/joda/time/tz/data/Asia/Makassar: 0
-  org/joda/time/tz/data/Asia/Manila: 0
-  org/joda/time/tz/data/Asia/Nicosia: 0
-  org/joda/time/tz/data/Asia/Novokuznetsk: 0
-  org/joda/time/tz/data/Asia/Novosibirsk: 0
-  org/joda/time/tz/data/Asia/Omsk: 0
-  org/joda/time/tz/data/Asia/Oral: 0
-  org/joda/time/tz/data/Asia/Pontianak: 0
-  org/joda/time/tz/data/Asia/Pyongyang: 0
-  org/joda/time/tz/data/Asia/Qatar: 0
-  org/joda/time/tz/data/Asia/Qostanay: 0
-  org/joda/time/tz/data/Asia/Qyzylorda: 0
-  org/joda/time/tz/data/Asia/Riyadh: 0
-  org/joda/time/tz/data/Asia/Sakhalin: 0
-  org/joda/time/tz/data/Asia/Samarkand: 0
-  org/joda/time/tz/data/Asia/Seoul: 0
-  org/joda/time/tz/data/Asia/Shanghai: 0
-  org/joda/time/tz/data/Asia/Singapore: 0
-  org/joda/time/tz/data/Asia/Srednekolymsk: 0
-  org/joda/time/tz/data/Asia/Taipei: 0
-  org/joda/time/tz/data/Asia/Tashkent: 0
-  org/joda/time/tz/data/Asia/Tbilisi: 0
-  org/joda/time/tz/data/Asia/Tehran: 0
-  org/joda/time/tz/data/Asia/Thimphu: 0
-  org/joda/time/tz/data/Asia/Tokyo: 0
-  org/joda/time/tz/data/Asia/Tomsk: 0
-  org/joda/time/tz/data/Asia/Ulaanbaatar: 0
-  org/joda/time/tz/data/Asia/Urumqi: 0
-  org/joda/time/tz/data/Asia/Ust-Nera: 0
-  org/joda/time/tz/data/Asia/Vladivostok: 0
-  org/joda/time/tz/data/Asia/Yakutsk: 0
-  org/joda/time/tz/data/Asia/Yangon: 0
-  org/joda/time/tz/data/Asia/Yekaterinburg: 0
-  org/joda/time/tz/data/Asia/Yerevan: 0
-  org/joda/time/tz/data/Atlantic/Azores: 0
-  org/joda/time/tz/data/Atlantic/Bermuda: 0
-  org/joda/time/tz/data/Atlantic/Canary: 0
-  org/joda/time/tz/data/Atlantic/Cape_Verde: 0
-  org/joda/time/tz/data/Atlantic/Faroe: 0
-  org/joda/time/tz/data/Atlantic/Madeira: 0
-  org/joda/time/tz/data/Atlantic/South_Georgia: 0
-  org/joda/time/tz/data/Atlantic/Stanley: 0
-  org/joda/time/tz/data/Australia/Adelaide: 0
-  org/joda/time/tz/data/Australia/Brisbane: 0
-  org/joda/time/tz/data/Australia/Broken_Hill: 0
-  org/joda/time/tz/data/Australia/Darwin: 0
-  org/joda/time/tz/data/Australia/Eucla: 0
-  org/joda/time/tz/data/Australia/Hobart: 0
-  org/joda/time/tz/data/Australia/Lindeman: 0
-  org/joda/time/tz/data/Australia/Lord_Howe: 0
-  org/joda/time/tz/data/Australia/Melbourne: 0
-  org/joda/time/tz/data/Australia/Perth: 0
-  org/joda/time/tz/data/Australia/Sydney: 0
-  org/joda/time/tz/data/Etc/GMT: 0
-  org/joda/time/tz/data/Etc/GMT+1: 0
-  org/joda/time/tz/data/Etc/GMT+10: 0
-  org/joda/time/tz/data/Etc/GMT+11: 0
-  org/joda/time/tz/data/Etc/GMT+12: 0
-  org/joda/time/tz/data/Etc/GMT+2: 0
-  org/joda/time/tz/data/Etc/GMT+3: 0
-  org/joda/time/tz/data/Etc/GMT+4: 0
-  org/joda/time/tz/data/Etc/GMT+5: 0
-  org/joda/time/tz/data/Etc/GMT+6: 0
-  org/joda/time/tz/data/Etc/GMT+7: 0
-  org/joda/time/tz/data/Etc/GMT+8: 0
-  org/joda/time/tz/data/Etc/GMT+9: 0
-  org/joda/time/tz/data/Etc/GMT-1: 0
-  org/joda/time/tz/data/Etc/GMT-10: 0
-  org/joda/time/tz/data/Etc/GMT-11: 0
-  org/joda/time/tz/data/Etc/GMT-12: 0
-  org/joda/time/tz/data/Etc/GMT-13: 0
-  org/joda/time/tz/data/Etc/GMT-14: 0
-  org/joda/time/tz/data/Etc/GMT-2: 0
-  org/joda/time/tz/data/Etc/GMT-3: 0
-  org/joda/time/tz/data/Etc/GMT-4: 0
-  org/joda/time/tz/data/Etc/GMT-5: 0
-  org/joda/time/tz/data/Etc/GMT-6: 0
-  org/joda/time/tz/data/Etc/GMT-7: 0
-  org/joda/time/tz/data/Etc/GMT-8: 0
-  org/joda/time/tz/data/Etc/GMT-9: 0
-  org/joda/time/tz/data/Etc/UTC: 0
-  org/joda/time/tz/data/Europe/Andorra: 0
-  org/joda/time/tz/data/Europe/Astrakhan: 0
-  org/joda/time/tz/data/Europe/Athens: 0
-  org/joda/time/tz/data/Europe/Belgrade: 0
-  org/joda/time/tz/data/Europe/Berlin: 0
-  org/joda/time/tz/data/Europe/Brussels: 0
-  org/joda/time/tz/data/Europe/Bucharest: 0
-  org/joda/time/tz/data/Europe/Budapest: 0
-  org/joda/time/tz/data/Europe/Chisinau: 0
-  org/joda/time/tz/data/Europe/Dublin: 0
-  org/joda/time/tz/data/Europe/Gibraltar: 0
-  org/joda/time/tz/data/Europe/Helsinki: 0
-  org/joda/time/tz/data/Europe/Istanbul: 0
-  org/joda/time/tz/data/Europe/Kaliningrad: 0
-  org/joda/time/tz/data/Europe/Kirov: 0
-  org/joda/time/tz/data/Europe/Kyiv: 0
-  org/joda/time/tz/data/Europe/Lisbon: 0
-  org/joda/time/tz/data/Europe/London: 0
-  org/joda/time/tz/data/Europe/Madrid: 0
-  org/joda/time/tz/data/Europe/Malta: 0
-  org/joda/time/tz/data/Europe/Minsk: 0
-  org/joda/time/tz/data/Europe/Moscow: 0
-  org/joda/time/tz/data/Europe/Paris: 0
-  org/joda/time/tz/data/Europe/Prague: 0
-  org/joda/time/tz/data/Europe/Riga: 0
-  org/joda/time/tz/data/Europe/Rome: 0
-  org/joda/time/tz/data/Europe/Samara: 0
-  org/joda/time/tz/data/Europe/Saratov: 0
-  org/joda/time/tz/data/Europe/Simferopol: 0
-  org/joda/time/tz/data/Europe/Sofia: 0
-  org/joda/time/tz/data/Europe/Tallinn: 0
-  org/joda/time/tz/data/Europe/Tirane: 0
-  org/joda/time/tz/data/Europe/Ulyanovsk: 0
-  org/joda/time/tz/data/Europe/Vienna: 0
-  org/joda/time/tz/data/Europe/Vilnius: 0
-  org/joda/time/tz/data/Europe/Volgograd: 0
-  org/joda/time/tz/data/Europe/Warsaw: 0
-  org/joda/time/tz/data/Europe/Zurich: 0
-  org/joda/time/tz/data/Indian/Chagos: 0
-  org/joda/time/tz/data/Indian/Maldives: 0
-  org/joda/time/tz/data/Indian/Mauritius: 0
-  org/joda/time/tz/data/Pacific/Apia: 0
-  org/joda/time/tz/data/Pacific/Auckland: 0
-  org/joda/time/tz/data/Pacific/Bougainville: 0
-  org/joda/time/tz/data/Pacific/Chatham: 0
-  org/joda/time/tz/data/Pacific/Easter: 0
-  org/joda/time/tz/data/Pacific/Efate: 0
-  org/joda/time/tz/data/Pacific/Fakaofo: 0
-  org/joda/time/tz/data/Pacific/Fiji: 0
-  org/joda/time/tz/data/Pacific/Galapagos: 0
-  org/joda/time/tz/data/Pacific/Gambier: 0
-  org/joda/time/tz/data/Pacific/Guadalcanal: 0
-  org/joda/time/tz/data/Pacific/Guam: 0
-  org/joda/time/tz/data/Pacific/Honolulu: 0
-  org/joda/time/tz/data/Pacific/Kanton: 0
-  org/joda/time/tz/data/Pacific/Kiritimati: 0
-  org/joda/time/tz/data/Pacific/Kosrae: 0
-  org/joda/time/tz/data/Pacific/Kwajalein: 0
-  org/joda/time/tz/data/Pacific/Marquesas: 0
-  org/joda/time/tz/data/Pacific/Nauru: 0
-  org/joda/time/tz/data/Pacific/Niue: 0
-  org/joda/time/tz/data/Pacific/Norfolk: 0
-  org/joda/time/tz/data/Pacific/Noumea: 0
-  org/joda/time/tz/data/Pacific/Pago_Pago: 0
-  org/joda/time/tz/data/Pacific/Palau: 0
-  org/joda/time/tz/data/Pacific/Pitcairn: 0
-  org/joda/time/tz/data/Pacific/Port_Moresby: 0
-  org/joda/time/tz/data/Pacific/Rarotonga: 0
-  org/joda/time/tz/data/Pacific/Tahiti: 0
-  org/joda/time/tz/data/Pacific/Tarawa: 0
-  org/joda/time/tz/data/Pacific/Tongatapu: 0
+resourcesInfo:
+  packageId: 127
+  sparseEntries: true
 doNotCompress:
-- resources.arsc
+- arsc
+- dex
+- jpg
+- mp4
+- png
+- so
+- wav
+- webp
 - AndroidManifest.xml
+- LICENSE_OFL
+- LICENSE_UNICODE
 - META-INF/services/androidx.appsearch.app.AppSearchDocumentClassMap
 - META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader
 - META-INF/services/io.grpc.LoadBalancerProvider
 - META-INF/services/io.grpc.NameResolverProvider
 - META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
 - META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory
-- lib/armeabi-v7a/libaffinityconfigurator.so
-- lib/armeabi-v7a/libandroid_gif_drawable_jni.so
-- lib/armeabi-v7a/libcardboard_sdk_jni.so
-- lib/armeabi-v7a/libcronet.151.0.7922.29.so
-- lib/armeabi-v7a/libdrishti_jni_native.so
-- lib/armeabi-v7a/libelements.so
-- lib/armeabi-v7a/libelements2.so
-- lib/armeabi-v7a/libfilterframework_jni.so
-- lib/armeabi-v7a/libframesequence.so
-- lib/armeabi-v7a/libGfxPluginCardboard_only_gles2.so
-- lib/armeabi-v7a/libgoogle3.so
-- lib/armeabi-v7a/libgvr_audio.so
-- lib/armeabi-v7a/libicing.so
-- lib/armeabi-v7a/libmemorymappedbufferjni.so
-- lib/armeabi-v7a/libnative_crash_handler_jni.so
-- lib/armeabi-v7a/libnativecrashdetectorutil.so
-- lib/armeabi-v7a/libopusV2JNI.so
-- lib/armeabi-v7a/libplatypus.so
-- lib/armeabi-v7a/libvpx.so
-- lib/armeabi-v7a/libvpxV2JNI.so
-- png
-- jpg
-- webp
-- res/5bo.binarypb
-- res/6Zd.binarypb
-- res/8hR
-- res/B_e.binarypb
-- res/CAj
-- wav
-- res/e1O
-- res/GyW
-- res/h6N
-- res/HJm
-- mp4
-- res/jjM.binarypb
-- res/K0z
-- res/LG2
-- res/M89
-- res/mCO.binarypb
-- res/Oqa
-- res/Oug
-- res/qtr.binarypb
-- res/xPj
-- res/YA3.pb
 - assets/datapush_release_version.binarypb
-- assets/empty_asset_generated_by_bazel~
-- assets/qos_container_manifest
-- assets/youtube_mobile_master_cert_2020_public_key
-- assets/youtube_mobile_master_cert_2021_public_key
-- assets/youtube_mobile_master_cert_2022_public_key
-- assets/youtube_mobile_master_cert_2023_public_key
-- assets/youtube_mobile_master_cert_2024_public_key
-- assets/youtube_mobile_master_cert_2025_public_key
-- assets/youtube_mobile_master_cert_2026_public_key
 - assets/dexopt/baseline.prof
 - assets/dexopt/baseline.profm
+- assets/empty_asset_generated_by_bazel~
 - assets/morphe/strings/kn.json
 - assets/morphe/strings/ml.json
 - assets/morphe/strings/my.json
@@ -474,17 +44,423 @@ doNotCompress:
 - assets/morphe/strings/sq.json
 - assets/morphe/strings/te.json
 - assets/morphe/strings/ur.json
-- assets/music_filegroup/query_engine_container_manifest.dat
-- assets/music_filegroup/youtube_activity_container_manifest.dat
-- assets/music_filegroup/youtube_music_prod_container_manifest.dat
-- assets/music_filegroup/youtube_singleton_account_container_manifest.dat
 - assets/music_filegroup/_srs_resources_eml_bundle/compact_channel_bar_animated_buttons_delegate_dea755803321aa0f
 - assets/music_filegroup/_srs_resources_eml_bundle/media_hub_delegate_6907fe817799c9a
 - assets/music_filegroup/_srs_resources_eml_bundle/music_circle_icon_button_style_functions.eml_39f162a73774b296
 - assets/music_filegroup/_srs_resources_eml_bundle/sy7_b0ba1e22eb7293ac
+- assets/music_filegroup/query_engine_container_manifest.dat
+- assets/music_filegroup/youtube_activity_container_manifest.dat
+- assets/music_filegroup/youtube_music_prod_container_manifest.dat
+- assets/music_filegroup/youtube_singleton_account_container_manifest.dat
 - assets/phenotype/com_android_billingclient_package_metadata.binarypb
 - assets/phenotype/com_google_android_gms_auth_account_client_package_metadata.binarypb
 - assets/phenotype/com_google_android_gms_device_performance_package_metadata.binarypb
 - assets/phenotype/com_google_android_libraries_consentverifier_package_metadata.binarypb
 - assets/phenotype/com_google_android_libraries_performance_primes_package_metadata.binarypb
 - assets/phenotype/com_google_android_libraries_user_profile_photopicker_package_metadata.binarypb
+- assets/qos_container_manifest
+- assets/youtube_mobile_master_cert_2020_public_key
+- assets/youtube_mobile_master_cert_2021_public_key
+- assets/youtube_mobile_master_cert_2022_public_key
+- assets/youtube_mobile_master_cert_2023_public_key
+- assets/youtube_mobile_master_cert_2024_public_key
+- assets/youtube_mobile_master_cert_2025_public_key
+- assets/youtube_mobile_master_cert_2026_public_key
+- car-app-api.level
+- org/joda/time/format/messages.properties
+- org/joda/time/format/messages_bg.properties
+- org/joda/time/format/messages_ca.properties
+- org/joda/time/format/messages_cs.properties
+- org/joda/time/format/messages_da.properties
+- org/joda/time/format/messages_de.properties
+- org/joda/time/format/messages_el.properties
+- org/joda/time/format/messages_en.properties
+- org/joda/time/format/messages_es.properties
+- org/joda/time/format/messages_eu.properties
+- org/joda/time/format/messages_fi.properties
+- org/joda/time/format/messages_fr.properties
+- org/joda/time/format/messages_ga.properties
+- org/joda/time/format/messages_hi.properties
+- org/joda/time/format/messages_hu.properties
+- org/joda/time/format/messages_in.properties
+- org/joda/time/format/messages_it.properties
+- org/joda/time/format/messages_iw.properties
+- org/joda/time/format/messages_ja.properties
+- org/joda/time/format/messages_kk.properties
+- org/joda/time/format/messages_ms.properties
+- org/joda/time/format/messages_nl.properties
+- org/joda/time/format/messages_nn.properties
+- org/joda/time/format/messages_no.properties
+- org/joda/time/format/messages_pl.properties
+- org/joda/time/format/messages_pt.properties
+- org/joda/time/format/messages_ro.properties
+- org/joda/time/format/messages_ru.properties
+- org/joda/time/format/messages_sk.properties
+- org/joda/time/format/messages_sq.properties
+- org/joda/time/format/messages_sv.properties
+- org/joda/time/format/messages_tr.properties
+- org/joda/time/format/messages_uk.properties
+- org/joda/time/format/messages_zh.properties
+- org/joda/time/tz/data/Africa/Abidjan
+- org/joda/time/tz/data/Africa/Algiers
+- org/joda/time/tz/data/Africa/Bissau
+- org/joda/time/tz/data/Africa/Cairo
+- org/joda/time/tz/data/Africa/Casablanca
+- org/joda/time/tz/data/Africa/Ceuta
+- org/joda/time/tz/data/Africa/El_Aaiun
+- org/joda/time/tz/data/Africa/Johannesburg
+- org/joda/time/tz/data/Africa/Juba
+- org/joda/time/tz/data/Africa/Khartoum
+- org/joda/time/tz/data/Africa/Lagos
+- org/joda/time/tz/data/Africa/Maputo
+- org/joda/time/tz/data/Africa/Monrovia
+- org/joda/time/tz/data/Africa/Nairobi
+- org/joda/time/tz/data/Africa/Ndjamena
+- org/joda/time/tz/data/Africa/Sao_Tome
+- org/joda/time/tz/data/Africa/Tripoli
+- org/joda/time/tz/data/Africa/Tunis
+- org/joda/time/tz/data/Africa/Windhoek
+- org/joda/time/tz/data/America/Adak
+- org/joda/time/tz/data/America/Anchorage
+- org/joda/time/tz/data/America/Araguaina
+- org/joda/time/tz/data/America/Argentina/Buenos_Aires
+- org/joda/time/tz/data/America/Argentina/Catamarca
+- org/joda/time/tz/data/America/Argentina/Cordoba
+- org/joda/time/tz/data/America/Argentina/Jujuy
+- org/joda/time/tz/data/America/Argentina/La_Rioja
+- org/joda/time/tz/data/America/Argentina/Mendoza
+- org/joda/time/tz/data/America/Argentina/Rio_Gallegos
+- org/joda/time/tz/data/America/Argentina/Salta
+- org/joda/time/tz/data/America/Argentina/San_Juan
+- org/joda/time/tz/data/America/Argentina/San_Luis
+- org/joda/time/tz/data/America/Argentina/Tucuman
+- org/joda/time/tz/data/America/Argentina/Ushuaia
+- org/joda/time/tz/data/America/Asuncion
+- org/joda/time/tz/data/America/Bahia
+- org/joda/time/tz/data/America/Bahia_Banderas
+- org/joda/time/tz/data/America/Barbados
+- org/joda/time/tz/data/America/Belem
+- org/joda/time/tz/data/America/Belize
+- org/joda/time/tz/data/America/Boa_Vista
+- org/joda/time/tz/data/America/Bogota
+- org/joda/time/tz/data/America/Boise
+- org/joda/time/tz/data/America/Cambridge_Bay
+- org/joda/time/tz/data/America/Campo_Grande
+- org/joda/time/tz/data/America/Cancun
+- org/joda/time/tz/data/America/Caracas
+- org/joda/time/tz/data/America/Cayenne
+- org/joda/time/tz/data/America/Chicago
+- org/joda/time/tz/data/America/Chihuahua
+- org/joda/time/tz/data/America/Ciudad_Juarez
+- org/joda/time/tz/data/America/Costa_Rica
+- org/joda/time/tz/data/America/Coyhaique
+- org/joda/time/tz/data/America/Cuiaba
+- org/joda/time/tz/data/America/Danmarkshavn
+- org/joda/time/tz/data/America/Dawson
+- org/joda/time/tz/data/America/Dawson_Creek
+- org/joda/time/tz/data/America/Denver
+- org/joda/time/tz/data/America/Detroit
+- org/joda/time/tz/data/America/Edmonton
+- org/joda/time/tz/data/America/Eirunepe
+- org/joda/time/tz/data/America/El_Salvador
+- org/joda/time/tz/data/America/Fort_Nelson
+- org/joda/time/tz/data/America/Fortaleza
+- org/joda/time/tz/data/America/Glace_Bay
+- org/joda/time/tz/data/America/Goose_Bay
+- org/joda/time/tz/data/America/Grand_Turk
+- org/joda/time/tz/data/America/Guatemala
+- org/joda/time/tz/data/America/Guayaquil
+- org/joda/time/tz/data/America/Guyana
+- org/joda/time/tz/data/America/Halifax
+- org/joda/time/tz/data/America/Havana
+- org/joda/time/tz/data/America/Hermosillo
+- org/joda/time/tz/data/America/Indiana/Indianapolis
+- org/joda/time/tz/data/America/Indiana/Knox
+- org/joda/time/tz/data/America/Indiana/Marengo
+- org/joda/time/tz/data/America/Indiana/Petersburg
+- org/joda/time/tz/data/America/Indiana/Tell_City
+- org/joda/time/tz/data/America/Indiana/Vevay
+- org/joda/time/tz/data/America/Indiana/Vincennes
+- org/joda/time/tz/data/America/Indiana/Winamac
+- org/joda/time/tz/data/America/Inuvik
+- org/joda/time/tz/data/America/Iqaluit
+- org/joda/time/tz/data/America/Jamaica
+- org/joda/time/tz/data/America/Juneau
+- org/joda/time/tz/data/America/Kentucky/Louisville
+- org/joda/time/tz/data/America/Kentucky/Monticello
+- org/joda/time/tz/data/America/La_Paz
+- org/joda/time/tz/data/America/Lima
+- org/joda/time/tz/data/America/Los_Angeles
+- org/joda/time/tz/data/America/Maceio
+- org/joda/time/tz/data/America/Managua
+- org/joda/time/tz/data/America/Manaus
+- org/joda/time/tz/data/America/Martinique
+- org/joda/time/tz/data/America/Matamoros
+- org/joda/time/tz/data/America/Mazatlan
+- org/joda/time/tz/data/America/Menominee
+- org/joda/time/tz/data/America/Merida
+- org/joda/time/tz/data/America/Metlakatla
+- org/joda/time/tz/data/America/Mexico_City
+- org/joda/time/tz/data/America/Miquelon
+- org/joda/time/tz/data/America/Moncton
+- org/joda/time/tz/data/America/Monterrey
+- org/joda/time/tz/data/America/Montevideo
+- org/joda/time/tz/data/America/New_York
+- org/joda/time/tz/data/America/Nome
+- org/joda/time/tz/data/America/Noronha
+- org/joda/time/tz/data/America/North_Dakota/Beulah
+- org/joda/time/tz/data/America/North_Dakota/Center
+- org/joda/time/tz/data/America/North_Dakota/New_Salem
+- org/joda/time/tz/data/America/Nuuk
+- org/joda/time/tz/data/America/Ojinaga
+- org/joda/time/tz/data/America/Panama
+- org/joda/time/tz/data/America/Paramaribo
+- org/joda/time/tz/data/America/Phoenix
+- org/joda/time/tz/data/America/Port-au-Prince
+- org/joda/time/tz/data/America/Porto_Velho
+- org/joda/time/tz/data/America/Puerto_Rico
+- org/joda/time/tz/data/America/Punta_Arenas
+- org/joda/time/tz/data/America/Rankin_Inlet
+- org/joda/time/tz/data/America/Recife
+- org/joda/time/tz/data/America/Regina
+- org/joda/time/tz/data/America/Resolute
+- org/joda/time/tz/data/America/Rio_Branco
+- org/joda/time/tz/data/America/Santarem
+- org/joda/time/tz/data/America/Santiago
+- org/joda/time/tz/data/America/Santo_Domingo
+- org/joda/time/tz/data/America/Sao_Paulo
+- org/joda/time/tz/data/America/Scoresbysund
+- org/joda/time/tz/data/America/Sitka
+- org/joda/time/tz/data/America/St_Johns
+- org/joda/time/tz/data/America/Swift_Current
+- org/joda/time/tz/data/America/Tegucigalpa
+- org/joda/time/tz/data/America/Thule
+- org/joda/time/tz/data/America/Tijuana
+- org/joda/time/tz/data/America/Toronto
+- org/joda/time/tz/data/America/Vancouver
+- org/joda/time/tz/data/America/Whitehorse
+- org/joda/time/tz/data/America/Winnipeg
+- org/joda/time/tz/data/America/Yakutat
+- org/joda/time/tz/data/Antarctica/Casey
+- org/joda/time/tz/data/Antarctica/Davis
+- org/joda/time/tz/data/Antarctica/Macquarie
+- org/joda/time/tz/data/Antarctica/Mawson
+- org/joda/time/tz/data/Antarctica/Palmer
+- org/joda/time/tz/data/Antarctica/Rothera
+- org/joda/time/tz/data/Antarctica/Troll
+- org/joda/time/tz/data/Antarctica/Vostok
+- org/joda/time/tz/data/Asia/Almaty
+- org/joda/time/tz/data/Asia/Amman
+- org/joda/time/tz/data/Asia/Anadyr
+- org/joda/time/tz/data/Asia/Aqtau
+- org/joda/time/tz/data/Asia/Aqtobe
+- org/joda/time/tz/data/Asia/Ashgabat
+- org/joda/time/tz/data/Asia/Atyrau
+- org/joda/time/tz/data/Asia/Baghdad
+- org/joda/time/tz/data/Asia/Baku
+- org/joda/time/tz/data/Asia/Bangkok
+- org/joda/time/tz/data/Asia/Barnaul
+- org/joda/time/tz/data/Asia/Beirut
+- org/joda/time/tz/data/Asia/Bishkek
+- org/joda/time/tz/data/Asia/Chita
+- org/joda/time/tz/data/Asia/Colombo
+- org/joda/time/tz/data/Asia/Damascus
+- org/joda/time/tz/data/Asia/Dhaka
+- org/joda/time/tz/data/Asia/Dili
+- org/joda/time/tz/data/Asia/Dubai
+- org/joda/time/tz/data/Asia/Dushanbe
+- org/joda/time/tz/data/Asia/Famagusta
+- org/joda/time/tz/data/Asia/Gaza
+- org/joda/time/tz/data/Asia/Hebron
+- org/joda/time/tz/data/Asia/Ho_Chi_Minh
+- org/joda/time/tz/data/Asia/Hong_Kong
+- org/joda/time/tz/data/Asia/Hovd
+- org/joda/time/tz/data/Asia/Irkutsk
+- org/joda/time/tz/data/Asia/Jakarta
+- org/joda/time/tz/data/Asia/Jayapura
+- org/joda/time/tz/data/Asia/Jerusalem
+- org/joda/time/tz/data/Asia/Kabul
+- org/joda/time/tz/data/Asia/Kamchatka
+- org/joda/time/tz/data/Asia/Karachi
+- org/joda/time/tz/data/Asia/Kathmandu
+- org/joda/time/tz/data/Asia/Khandyga
+- org/joda/time/tz/data/Asia/Kolkata
+- org/joda/time/tz/data/Asia/Krasnoyarsk
+- org/joda/time/tz/data/Asia/Kuching
+- org/joda/time/tz/data/Asia/Macau
+- org/joda/time/tz/data/Asia/Magadan
+- org/joda/time/tz/data/Asia/Makassar
+- org/joda/time/tz/data/Asia/Manila
+- org/joda/time/tz/data/Asia/Nicosia
+- org/joda/time/tz/data/Asia/Novokuznetsk
+- org/joda/time/tz/data/Asia/Novosibirsk
+- org/joda/time/tz/data/Asia/Omsk
+- org/joda/time/tz/data/Asia/Oral
+- org/joda/time/tz/data/Asia/Pontianak
+- org/joda/time/tz/data/Asia/Pyongyang
+- org/joda/time/tz/data/Asia/Qatar
+- org/joda/time/tz/data/Asia/Qostanay
+- org/joda/time/tz/data/Asia/Qyzylorda
+- org/joda/time/tz/data/Asia/Riyadh
+- org/joda/time/tz/data/Asia/Sakhalin
+- org/joda/time/tz/data/Asia/Samarkand
+- org/joda/time/tz/data/Asia/Seoul
+- org/joda/time/tz/data/Asia/Shanghai
+- org/joda/time/tz/data/Asia/Singapore
+- org/joda/time/tz/data/Asia/Srednekolymsk
+- org/joda/time/tz/data/Asia/Taipei
+- org/joda/time/tz/data/Asia/Tashkent
+- org/joda/time/tz/data/Asia/Tbilisi
+- org/joda/time/tz/data/Asia/Tehran
+- org/joda/time/tz/data/Asia/Thimphu
+- org/joda/time/tz/data/Asia/Tokyo
+- org/joda/time/tz/data/Asia/Tomsk
+- org/joda/time/tz/data/Asia/Ulaanbaatar
+- org/joda/time/tz/data/Asia/Urumqi
+- org/joda/time/tz/data/Asia/Ust-Nera
+- org/joda/time/tz/data/Asia/Vladivostok
+- org/joda/time/tz/data/Asia/Yakutsk
+- org/joda/time/tz/data/Asia/Yangon
+- org/joda/time/tz/data/Asia/Yekaterinburg
+- org/joda/time/tz/data/Asia/Yerevan
+- org/joda/time/tz/data/Atlantic/Azores
+- org/joda/time/tz/data/Atlantic/Bermuda
+- org/joda/time/tz/data/Atlantic/Canary
+- org/joda/time/tz/data/Atlantic/Cape_Verde
+- org/joda/time/tz/data/Atlantic/Faroe
+- org/joda/time/tz/data/Atlantic/Madeira
+- org/joda/time/tz/data/Atlantic/South_Georgia
+- org/joda/time/tz/data/Atlantic/Stanley
+- org/joda/time/tz/data/Australia/Adelaide
+- org/joda/time/tz/data/Australia/Brisbane
+- org/joda/time/tz/data/Australia/Broken_Hill
+- org/joda/time/tz/data/Australia/Darwin
+- org/joda/time/tz/data/Australia/Eucla
+- org/joda/time/tz/data/Australia/Hobart
+- org/joda/time/tz/data/Australia/Lindeman
+- org/joda/time/tz/data/Australia/Lord_Howe
+- org/joda/time/tz/data/Australia/Melbourne
+- org/joda/time/tz/data/Australia/Perth
+- org/joda/time/tz/data/Australia/Sydney
+- org/joda/time/tz/data/CET
+- org/joda/time/tz/data/EET
+- org/joda/time/tz/data/Etc/GMT
+- org/joda/time/tz/data/Etc/GMT+1
+- org/joda/time/tz/data/Etc/GMT+10
+- org/joda/time/tz/data/Etc/GMT+11
+- org/joda/time/tz/data/Etc/GMT+12
+- org/joda/time/tz/data/Etc/GMT+2
+- org/joda/time/tz/data/Etc/GMT+3
+- org/joda/time/tz/data/Etc/GMT+4
+- org/joda/time/tz/data/Etc/GMT+5
+- org/joda/time/tz/data/Etc/GMT+6
+- org/joda/time/tz/data/Etc/GMT+7
+- org/joda/time/tz/data/Etc/GMT+8
+- org/joda/time/tz/data/Etc/GMT+9
+- org/joda/time/tz/data/Etc/GMT-1
+- org/joda/time/tz/data/Etc/GMT-10
+- org/joda/time/tz/data/Etc/GMT-11
+- org/joda/time/tz/data/Etc/GMT-12
+- org/joda/time/tz/data/Etc/GMT-13
+- org/joda/time/tz/data/Etc/GMT-14
+- org/joda/time/tz/data/Etc/GMT-2
+- org/joda/time/tz/data/Etc/GMT-3
+- org/joda/time/tz/data/Etc/GMT-4
+- org/joda/time/tz/data/Etc/GMT-5
+- org/joda/time/tz/data/Etc/GMT-6
+- org/joda/time/tz/data/Etc/GMT-7
+- org/joda/time/tz/data/Etc/GMT-8
+- org/joda/time/tz/data/Etc/GMT-9
+- org/joda/time/tz/data/Etc/UTC
+- org/joda/time/tz/data/Europe/Andorra
+- org/joda/time/tz/data/Europe/Astrakhan
+- org/joda/time/tz/data/Europe/Athens
+- org/joda/time/tz/data/Europe/Belgrade
+- org/joda/time/tz/data/Europe/Berlin
+- org/joda/time/tz/data/Europe/Brussels
+- org/joda/time/tz/data/Europe/Bucharest
+- org/joda/time/tz/data/Europe/Budapest
+- org/joda/time/tz/data/Europe/Chisinau
+- org/joda/time/tz/data/Europe/Dublin
+- org/joda/time/tz/data/Europe/Gibraltar
+- org/joda/time/tz/data/Europe/Helsinki
+- org/joda/time/tz/data/Europe/Istanbul
+- org/joda/time/tz/data/Europe/Kaliningrad
+- org/joda/time/tz/data/Europe/Kirov
+- org/joda/time/tz/data/Europe/Kyiv
+- org/joda/time/tz/data/Europe/Lisbon
+- org/joda/time/tz/data/Europe/London
+- org/joda/time/tz/data/Europe/Madrid
+- org/joda/time/tz/data/Europe/Malta
+- org/joda/time/tz/data/Europe/Minsk
+- org/joda/time/tz/data/Europe/Moscow
+- org/joda/time/tz/data/Europe/Paris
+- org/joda/time/tz/data/Europe/Prague
+- org/joda/time/tz/data/Europe/Riga
+- org/joda/time/tz/data/Europe/Rome
+- org/joda/time/tz/data/Europe/Samara
+- org/joda/time/tz/data/Europe/Saratov
+- org/joda/time/tz/data/Europe/Simferopol
+- org/joda/time/tz/data/Europe/Sofia
+- org/joda/time/tz/data/Europe/Tallinn
+- org/joda/time/tz/data/Europe/Tirane
+- org/joda/time/tz/data/Europe/Ulyanovsk
+- org/joda/time/tz/data/Europe/Vienna
+- org/joda/time/tz/data/Europe/Vilnius
+- org/joda/time/tz/data/Europe/Volgograd
+- org/joda/time/tz/data/Europe/Warsaw
+- org/joda/time/tz/data/Europe/Zurich
+- org/joda/time/tz/data/Indian/Chagos
+- org/joda/time/tz/data/Indian/Maldives
+- org/joda/time/tz/data/Indian/Mauritius
+- org/joda/time/tz/data/Pacific/Apia
+- org/joda/time/tz/data/Pacific/Auckland
+- org/joda/time/tz/data/Pacific/Bougainville
+- org/joda/time/tz/data/Pacific/Chatham
+- org/joda/time/tz/data/Pacific/Easter
+- org/joda/time/tz/data/Pacific/Efate
+- org/joda/time/tz/data/Pacific/Fakaofo
+- org/joda/time/tz/data/Pacific/Fiji
+- org/joda/time/tz/data/Pacific/Galapagos
+- org/joda/time/tz/data/Pacific/Gambier
+- org/joda/time/tz/data/Pacific/Guadalcanal
+- org/joda/time/tz/data/Pacific/Guam
+- org/joda/time/tz/data/Pacific/Honolulu
+- org/joda/time/tz/data/Pacific/Kanton
+- org/joda/time/tz/data/Pacific/Kiritimati
+- org/joda/time/tz/data/Pacific/Kosrae
+- org/joda/time/tz/data/Pacific/Kwajalein
+- org/joda/time/tz/data/Pacific/Marquesas
+- org/joda/time/tz/data/Pacific/Nauru
+- org/joda/time/tz/data/Pacific/Niue
+- org/joda/time/tz/data/Pacific/Norfolk
+- org/joda/time/tz/data/Pacific/Noumea
+- org/joda/time/tz/data/Pacific/Pago_Pago
+- org/joda/time/tz/data/Pacific/Palau
+- org/joda/time/tz/data/Pacific/Pitcairn
+- org/joda/time/tz/data/Pacific/Port_Moresby
+- org/joda/time/tz/data/Pacific/Rarotonga
+- org/joda/time/tz/data/Pacific/Tahiti
+- org/joda/time/tz/data/Pacific/Tarawa
+- org/joda/time/tz/data/Pacific/Tongatapu
+- org/joda/time/tz/data/WET
+- org/joda/time/tz/data/ZoneInfoMap
+- res/raw/build_data.pb
+- res/raw/com_android_billingclient_heterodyne_info
+- res/raw/com_android_billingclient_registration_info.binarypb
+- res/raw/com_google_android_gms_auth_account_client_heterodyne_info
+- res/raw/com_google_android_gms_auth_account_client_registration_info.binarypb
+- res/raw/com_google_android_gms_clearcut_client_heterodyne_info
+- res/raw/com_google_android_gms_device_performance_heterodyne_info
+- res/raw/com_google_android_gms_device_performance_registration_info.binarypb
+- res/raw/com_google_android_gms_droidguardclient_heterodyne_info
+- res/raw/com_google_android_gms_measurement_heterodyne_info
+- res/raw/com_google_android_gms_ulr_heterodyne_info
+- res/raw/com_google_android_gms_usagereporting_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_heterodyne_info
+- res/raw/com_google_android_libraries_consentverifier_registration_info.binarypb
+- res/raw/com_google_android_libraries_notifications_platform_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_heterodyne_info
+- res/raw/com_google_android_libraries_performance_primes_registration_info.binarypb
+- res/raw/com_google_android_libraries_user_profile_photopicker_heterodyne_info
+- res/raw/com_google_android_libraries_user_profile_photopicker_registration_info.binarypb

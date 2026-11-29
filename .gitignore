@@ -5,3 +5,9 @@ build/
 *.keystore
 *.pem
 *.key
+
+*.orig
+*.before-tv-focus-v2-*
+
+*.orig
+*.before-tv-focus-v2-*

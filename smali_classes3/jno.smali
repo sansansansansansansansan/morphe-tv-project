@@ -1,0 +1,23 @@
+.class public final synthetic Ljno;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lcmfq;
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lapwa;
+
+    .line 2
+    .line 3
+    check-cast p1, Lbxvb;
+
+    .line 4
+    .line 5
+    return-object p1
+.end method

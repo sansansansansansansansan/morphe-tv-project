@@ -22,39 +22,6 @@
     return-object v0
 .end method
 
-.method private static findByDescription(Landroid/view/View;Ljava/lang/CharSequence;)Landroid/view/View;
-    .locals 4
-    if-eqz p0, :find_desc_missing
-    invoke-virtual {p0}, Landroid/view/View;->getContentDescription()Ljava/lang/CharSequence;
-    move-result-object v0
-    if-eqz v0, :find_desc_children
-    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-    move-result v0
-    if-eqz v0, :find_desc_children
-    return-object p0
-    :find_desc_children
-    instance-of v0, p0, Landroid/view/ViewGroup;
-    if-eqz v0, :find_desc_missing
-    check-cast p0, Landroid/view/ViewGroup;
-    const/4 v0, 0x0
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-    move-result v1
-    :find_desc_loop
-    if-ge v0, v1, :find_desc_missing
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-    move-result-object v2
-    invoke-static {v2, p1}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByDescription(Landroid/view/View;Ljava/lang/CharSequence;)Landroid/view/View;
-    move-result-object v3
-    if-eqz v3, :find_desc_next
-    return-object v3
-    :find_desc_next
-    add-int/lit8 v0, v0, 0x1
-    goto :find_desc_loop
-    :find_desc_missing
-    const/4 v0, 0x0
-    return-object v0
-.end method
-
 .method private static isWithin(Landroid/view/View;Landroid/view/View;)Z
     .locals 2
     if-eqz p0, :within_no
@@ -76,8 +43,108 @@
     return v0
 .end method
 
+.method private static getTabContainer(Landroid/app/Activity;)Landroid/view/ViewGroup;
+    .locals 2
+    const-string v0, "pivot_bar"
+    invoke-static {p0, v0}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
+    move-result-object v0
+    instance-of v1, v0, Landroid/view/ViewGroup;
+    if-eqz v1, :tabs_missing
+    check-cast v0, Landroid/view/ViewGroup;
+    invoke-static {v0}, Lapp/morphe/extension/music/patches/MusicGlassNavigationBar;->-$$Nest$smgetTabs(Landroid/view/ViewGroup;)Landroid/view/ViewGroup;
+    move-result-object v0
+    return-object v0
+    :tabs_missing
+    const/4 v0, 0x0
+    return-object v0
+.end method
+
+.method private static findGridView(Landroid/view/View;)Landroid/widget/GridView;
+    .locals 4
+    if-eqz p0, :grid_missing
+    instance-of v0, p0, Landroid/widget/GridView;
+    if-eqz v0, :grid_search_children
+    check-cast p0, Landroid/widget/GridView;
+    return-object p0
+    :grid_search_children
+    instance-of v0, p0, Landroid/view/ViewGroup;
+    if-eqz v0, :grid_missing
+    check-cast p0, Landroid/view/ViewGroup;
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    move-result v1
+    const/4 v0, 0x0
+    :grid_loop
+    if-ge v0, v1, :grid_missing
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v2
+    invoke-static {v2}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findGridView(Landroid/view/View;)Landroid/widget/GridView;
+    move-result-object v3
+    if-eqz v3, :grid_next
+    return-object v3
+    :grid_next
+    add-int/lit8 v0, v0, 0x1
+    goto :grid_loop
+    :grid_missing
+    const/4 v0, 0x0
+    return-object v0
+.end method
+
+.method private static findFirstSongRow(Landroid/app/Activity;)Landroid/view/View;
+    .locals 3
+    const-string v0, "section_list_content"
+    invoke-static {p0, v0}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
+    move-result-object v0
+    invoke-static {v0}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findGridView(Landroid/view/View;)Landroid/widget/GridView;
+    move-result-object v0
+    if-eqz v0, :song_row_missing
+    const/4 v1, 0x1
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v0
+    instance-of v1, v0, Landroid/view/ViewGroup;
+    if-eqz v1, :song_row_missing
+    check-cast v0, Landroid/view/ViewGroup;
+    const/4 v1, 0x0
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v0
+    if-eqz v0, :song_row_missing
+    invoke-virtual {v0}, Landroid/view/View;->isFocusable()Z
+    move-result v1
+    if-eqz v1, :song_row_missing
+    invoke-virtual {v0}, Landroid/view/View;->isShown()Z
+    move-result v1
+    if-eqz v1, :song_row_missing
+    return-object v0
+    :song_row_missing
+    const/4 v0, 0x0
+    return-object v0
+.end method
+
+.method private static routeFocus(Landroid/view/View;Landroid/view/View;)Z
+    .locals 1
+    if-eqz p0, :route_stay
+    invoke-virtual {p0}, Landroid/view/View;->isShown()Z
+    move-result v0
+    if-eqz v0, :route_stay
+    invoke-virtual {p0}, Landroid/view/View;->isFocusable()Z
+    move-result v0
+    if-eqz v0, :route_stay
+    invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
+    move-result v0
+    if-eqz v0, :route_stay
+    const/4 v0, 0x1
+    return v0
+    :route_stay
+    if-eqz p1, :route_failed
+    invoke-virtual {p1}, Landroid/view/View;->requestFocus()Z
+    const/4 v0, 0x1
+    return v0
+    :route_failed
+    const/4 v0, 0x0
+    return v0
+.end method
+
 .method public static handleDpad(Landroid/app/Activity;I)Z
-    .locals 8
+    .locals 14
     const/16 v0, 0x13
     if-eq p1, v0, :dpad_valid
     const/16 v0, 0x14
@@ -97,11 +164,8 @@
     const-string v2, "avatar_menu_button"
     invoke-static {p0, v2}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
     move-result-object v2
-    const-string v3, "Artists"
-    const v0, 0x1020002
-    invoke-virtual {p0, v0}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
-    move-result-object v0
-    invoke-static {v0, v3}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByDescription(Landroid/view/View;Ljava/lang/CharSequence;)Landroid/view/View;
+    const-string v3, "top_bar_menu_item_image_view"
+    invoke-static {p0, v3}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
     move-result-object v3
     const-string v4, "mini_player_media_route_button"
     invoke-static {p0, v4}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
@@ -115,30 +179,52 @@
     const-string v7, "mini_player_next_button"
     invoke-static {p0, v7}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findByName(Landroid/app/Activity;Ljava/lang/String;)Landroid/view/View;
     move-result-object v7
+    invoke-static {p0}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->getTabContainer(Landroid/app/Activity;)Landroid/view/ViewGroup;
+    move-result-object v13
+    if-eqz v13, :tabs_not_found
+    const/4 v0, 0x0
+    invoke-virtual {v13, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v8
+    const/4 v0, 0x1
+    invoke-virtual {v13, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v9
+    const/4 v0, 0x2
+    invoke-virtual {v13, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-result-object v10
+    goto :tabs_loaded
+    :tabs_not_found
+    const/4 v8, 0x0
+    const/4 v9, 0x0
+    const/4 v10, 0x0
+    :tabs_loaded
+    const/4 v12, 0x0
 
     invoke-static {v1, v2}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
     move-result v0
-    if-eqz v0, :check_artists
+    if-eqz v0, :check_activity_feed
     const/16 v0, 0x15
     if-ne p1, v0, :account_not_left
-    move-object v0, v3
+    move-object v12, v3
     goto :dpad_route
     :account_not_left
     const/16 v0, 0x14
-    if-ne p1, v0, :account_up_right
-    move-object v0, v7
+    if-ne p1, v0, :account_stay
+    move-object v12, v7
     goto :dpad_route
-    :account_up_right
-    move-object v0, v2
+    :account_stay
+    move-object v12, v2
     goto :dpad_route
 
-    :check_artists
+    :check_activity_feed
     invoke-static {v1, v3}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
     move-result v0
     if-eqz v0, :check_cast
     const/16 v0, 0x16
-    if-ne p1, v0, :dpad_unhandled
-    move-object v0, v2
+    if-ne p1, v0, :feed_stay
+    move-object v12, v2
+    goto :dpad_route
+    :feed_stay
+    move-object v12, v3
     goto :dpad_route
 
     :check_cast
@@ -147,12 +233,17 @@
     if-eqz v0, :check_previous
     const/16 v0, 0x16
     if-ne p1, v0, :cast_not_right
-    move-object v0, v5
+    move-object v12, v5
     goto :dpad_route
     :cast_not_right
     const/16 v0, 0x15
+    if-ne p1, v0, :cast_not_left
+    move-object v12, v4
+    goto :dpad_route
+    :cast_not_left
+    const/16 v0, 0x14
     if-ne p1, v0, :dpad_unhandled
-    move-object v0, v4
+    move-object v12, v9
     goto :dpad_route
 
     :check_previous
@@ -161,12 +252,17 @@
     if-eqz v0, :check_play
     const/16 v0, 0x15
     if-ne p1, v0, :previous_not_left
-    move-object v0, v4
+    move-object v12, v4
     goto :dpad_route
     :previous_not_left
     const/16 v0, 0x16
+    if-ne p1, v0, :previous_not_right
+    move-object v12, v6
+    goto :dpad_route
+    :previous_not_right
+    const/16 v0, 0x14
     if-ne p1, v0, :dpad_unhandled
-    move-object v0, v6
+    move-object v12, v10
     goto :dpad_route
 
     :check_play
@@ -175,35 +271,111 @@
     if-eqz v0, :check_next
     const/16 v0, 0x15
     if-ne p1, v0, :play_not_left
-    move-object v0, v5
+    move-object v12, v5
     goto :dpad_route
     :play_not_left
     const/16 v0, 0x16
+    if-ne p1, v0, :play_not_right
+    move-object v12, v7
+    goto :dpad_route
+    :play_not_right
+    const/16 v0, 0x14
     if-ne p1, v0, :dpad_unhandled
-    move-object v0, v7
+    move-object v12, v10
     goto :dpad_route
 
     :check_next
     invoke-static {v1, v7}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
     move-result v0
-    if-eqz v0, :dpad_unhandled
+    if-eqz v0, :check_home
     const/16 v0, 0x15
     if-ne p1, v0, :next_not_left
-    move-object v0, v6
+    move-object v12, v6
     goto :dpad_route
     :next_not_left
     const/16 v0, 0x13
     if-ne p1, v0, :next_not_up
-    move-object v0, v2
+    move-object v12, v2
     goto :dpad_route
     :next_not_up
-    # RIGHT and DOWN intentionally retain focus on Next.
-    move-object v0, v7
+    const/16 v0, 0x14
+    if-ne p1, v0, :next_not_down
+    move-object v12, v10
+    goto :dpad_route
+    :next_not_down
+    move-object v12, v7
+    goto :dpad_route
+
+    :check_home
+    invoke-static {v1, v8}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
+    move-result v0
+    if-eqz v0, :check_search
+    const/16 v0, 0x15
+    if-ne p1, v0, :home_not_left
+    move-object v12, v8
+    goto :dpad_route
+    :home_not_left
+    const/16 v0, 0x16
+    if-ne p1, v0, :home_not_right
+    move-object v12, v9
+    goto :dpad_route
+    :home_not_right
+    const/16 v0, 0x13
+    if-ne p1, v0, :home_stay
+    invoke-static {p0}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->findFirstSongRow(Landroid/app/Activity;)Landroid/view/View;
+    move-result-object v12
+    goto :dpad_route
+    :home_stay
+    move-object v12, v8
+    goto :dpad_route
+
+    :check_search
+    invoke-static {v1, v9}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
+    move-result v0
+    if-eqz v0, :check_library
+    const/16 v0, 0x15
+    if-ne p1, v0, :search_not_left
+    move-object v12, v8
+    goto :dpad_route
+    :search_not_left
+    const/16 v0, 0x16
+    if-ne p1, v0, :search_not_right
+    move-object v12, v10
+    goto :dpad_route
+    :search_not_right
+    const/16 v0, 0x13
+    if-ne p1, v0, :search_stay
+    move-object v12, v4
+    goto :dpad_route
+    :search_stay
+    move-object v12, v9
+    goto :dpad_route
+
+    :check_library
+    invoke-static {v1, v10}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->isWithin(Landroid/view/View;Landroid/view/View;)Z
+    move-result v0
+    if-eqz v0, :dpad_unhandled
+    const/16 v0, 0x15
+    if-ne p1, v0, :library_not_left
+    move-object v12, v9
+    goto :dpad_route
+    :library_not_left
+    const/16 v0, 0x16
+    if-ne p1, v0, :library_not_right
+    move-object v12, v10
+    goto :dpad_route
+    :library_not_right
+    const/16 v0, 0x13
+    if-ne p1, v0, :library_stay
+    move-object v12, v7
+    goto :dpad_route
+    :library_stay
+    move-object v12, v10
+    goto :dpad_route
 
     :dpad_route
-    if-eqz v0, :dpad_unhandled
-    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
-    const/4 v0, 0x1
+    invoke-static {v12, v1}, Lapp/morphe/extension/music/patches/TvFocusNavigationPatch;->routeFocus(Landroid/view/View;Landroid/view/View;)Z
+    move-result v0
     return v0
 
     :dpad_unhandled

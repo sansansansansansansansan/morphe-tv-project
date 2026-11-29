@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/manage_account_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/yt_outline_experimental_person_gear_black_24" android:scaleType="center" android:tint="?ytTextPrimary" android:contentDescription="@string/account_switcher_manage_account" />
+    <com.google.android.libraries.youtube.common.ui.YouTubeTextView android:textColor="?ytTextPrimary" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/manage_account_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="40.0dp" android:text="@string/account_switcher_manage_account" android:singleLine="true" android:textAlignment="viewStart" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+</LinearLayout>

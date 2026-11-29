@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <overlayable name="MorpheThemeColor">
+        <policy type="public">
+            <item type="color" name="morphe_theme_color_dark" />
+        </policy>
+    </overlayable>
+</resources>

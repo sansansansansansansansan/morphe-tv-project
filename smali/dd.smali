@@ -1,0 +1,56 @@
+.class public final synthetic Ldd;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lec;
+
+.field public final synthetic b:Landroid/os/Bundle;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lec;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Ldd;->a:Lec;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ldd;->b:Landroid/os/Bundle;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ldd;->a:Lec;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Ldd;->b:Landroid/os/Bundle;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p0}, Lec;->lambda$performViewCreated$7$android-support-v4-app-Fragment(Landroid/os/Bundle;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

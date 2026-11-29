@@ -19325,11 +19325,11 @@
     move-result-object v0
     if-eqz v0, :cond_morphe_account_right_done
     invoke-virtual {v0, v4}, Landroid/view/View;->setNextFocusRightId(I)V
-    # Route LEFT from Account to the visible Artists tab.
+    # Route LEFT from Account to the visible Activity feed tab.
     const v1, 0x1020002
     invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
     move-result-object v1
-    const-string v2, "Artists"
+    const-string v2, "Activity feed"
     invoke-static {v1, v2}, Lcom/google/android/apps/youtube/music/activities/MusicActivity;->morpheFindViewWithDescription(Landroid/view/View;Ljava/lang/CharSequence;)Landroid/view/View;
     move-result-object v1
     if-eqz v1, :cond_morphe_account_down
@@ -19363,11 +19363,11 @@
     invoke-virtual {v0, v1}, Landroid/view/View;->setNextFocusDownId(I)V
     :cond_morphe_account_left_down_done
 
-    # Artists -> RIGHT -> Account (reverse route for the existing Account -> LEFT link).
+    # Activity feed -> RIGHT -> Account (reverse route for the existing Account -> LEFT link).
     const v1, 0x1020002
     invoke-virtual {p0, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
     move-result-object v1
-    const-string v2, "Artists"
+    const-string v2, "Activity feed"
     invoke-static {v1, v2}, Lcom/google/android/apps/youtube/music/activities/MusicActivity;->morpheFindViewWithDescription(Landroid/view/View;Ljava/lang/CharSequence;)Landroid/view/View;
     move-result-object v1
     if-eqz v1, :cond_morphe_reverse_next
