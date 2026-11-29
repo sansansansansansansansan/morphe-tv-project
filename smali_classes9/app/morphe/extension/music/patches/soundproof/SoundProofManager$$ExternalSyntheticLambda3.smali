@@ -1,0 +1,42 @@
+.class public final synthetic Lapp/morphe/extension/music/patches/soundproof/SoundProofManager$$ExternalSyntheticLambda3;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;
+
+.field public final synthetic f$1:Lapp/morphe/extension/music/patches/soundproof/domain/VoteTarget;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;Lapp/morphe/extension/music/patches/soundproof/domain/VoteTarget;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lapp/morphe/extension/music/patches/soundproof/SoundProofManager$$ExternalSyntheticLambda3;->f$0:Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;
+
+    iput-object p2, p0, Lapp/morphe/extension/music/patches/soundproof/SoundProofManager$$ExternalSyntheticLambda3;->f$1:Lapp/morphe/extension/music/patches/soundproof/domain/VoteTarget;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lapp/morphe/extension/music/patches/soundproof/SoundProofManager$$ExternalSyntheticLambda3;->f$0:Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;
+
+    iget-object p0, p0, Lapp/morphe/extension/music/patches/soundproof/SoundProofManager$$ExternalSyntheticLambda3;->f$1:Lapp/morphe/extension/music/patches/soundproof/domain/VoteTarget;
+
+    invoke-static {v0, p0}, Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;->$r8$lambda$NN8yB1tG3tjBgZ0-p8PzyWgT3ZQ(Lapp/morphe/extension/music/patches/soundproof/SoundProofManager;Lapp/morphe/extension/music/patches/soundproof/domain/VoteTarget;)V
+
+    return-void
+.end method
